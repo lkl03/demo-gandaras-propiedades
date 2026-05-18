@@ -1,2 +1,7 @@
-# demo-gandaras-propiedades
-Demo web para Gándaras Propiedades — diseñada por eterlab.
+# Gándaras Propiedades
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
